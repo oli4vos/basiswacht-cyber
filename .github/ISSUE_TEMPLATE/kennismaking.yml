@@ -1,0 +1,27 @@
+name: Algemene vraag
+description: Stel een algemene vraag over digitale veiligheid of een kennismaking. Dit bericht is openbaar.
+title: "Vraag: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Dit is een openbaar GitHub-issue. Deel geen wachtwoorden, klantgegevens, interne systemen of details over kwetsbaarheden. Voor acute incidenten: neem direct contact op met je eigen IT-dienstverlener of incidentrespons-partner."
+  - type: dropdown
+    id: onderwerp
+    attributes:
+      label: Onderwerp
+      options:
+        - Cyberbasis scan
+        - Basis op orde
+        - Incident en herstel
+        - Andere algemene vraag
+    validations:
+      required: true
+  - type: textarea
+    id: vraag
+    attributes:
+      label: Algemene vraag
+      description: Beschrijf je vraag zonder vertrouwelijke informatie.
+      placeholder: Ik wil weten welke eerste stappen voor mijn onderneming passend zijn.
+    validations:
+      required: true

@@ -1,4 +1,4 @@
-# Sterk Digitaal
+# Basiswacht Cyber
 
 Een eerste, statische website en dienstconcept voor een cybersecuritybureau dat kleine ondernemers helpt. De site bevat een zelfcheck die volledig in de browser draait en geen antwoorden verzendt of opslaat.
 
@@ -8,11 +8,9 @@ Open `index.html` in een browser. Er zijn geen buildstappen of externe JavaScrip
 
 ## Publiceren met GitHub Pages
 
-1. Maak een GitHub-repository en push deze bestanden naar de standaardbranch.
-2. Open **Settings → Pages** en kies **Deploy from a branch**, de standaardbranch en map **/(root)**.
-3. Controleer de door GitHub getoonde URL en test de zelfcheck op mobiel en desktop.
+De repository gebruikt GitHub Pages vanaf de `main`-branch en de map `/(root)`. Controleer na iedere wijziging de door GitHub getoonde URL en test de zelfcheck op mobiel en desktop.
 
-De site heeft geen backend, contactformulier of analytics. Voor een echt bureau moeten naam, contactkanaal, aanbod en eventuele privacyverklaring worden bevestigd voordat de site publiek als bedrijfswebsite wordt gebruikt.
+De site heeft geen backend, contactformulier of analytics. Algemene vragen lopen via openbare GitHub-issues; daarbij mogen geen gevoelige gegevens worden gedeeld. Voor een volledig bureau zijn een eigen contactkanaal, definitief aanbod, bedrijfsgegevens en eventuele privacyverklaring nodig.
 
 ## Inhoud en grenzen
 
